@@ -1,0 +1,192 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "478753e2-e95f-4598-95d1-cd9ba835ca29")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 163.83 52.07)
+		(size 93.98 58.42)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 153 0 0.3019607843)
+		)
+		(uuid "309c2048-a957-48d9-8846-98f084c6746e")
+		(property "Sheetname" "DAC"
+			(at 163.83 51.3584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "dac.kicad_sch"
+			(at 163.83 111.0746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ARC-RCA"
+				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/dbaec1e3-691d-49ea-a536-b8c3f5f5aa0a"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 19.05)
+		(size 95.25 62.23)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 0 0.3019607843)
+		)
+		(uuid "678ff214-2bc4-423f-b97b-12f2769faa48")
+		(property "Sheetname" "PCM-I2S"
+			(at 25.4 18.3384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PCM-I2S.kicad_sch"
+			(at 25.4 81.8646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ARC-RCA"
+				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/dbaec1e3-691d-49ea-a536-b8c3f5f5aa0a"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 26.67 111.76)
+		(size 90.17 59.69)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 0 0 0.3019607843)
+		)
+		(uuid "7e54157c-d7c4-45e9-88f9-82e0dc151245")
+		(property "Sheetname" "SPDIF"
+			(at 26.67 111.0484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "spdif.kicad_sch"
+			(at 26.67 172.0346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ARC-RCA"
+				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/dbaec1e3-691d-49ea-a536-b8c3f5f5aa0a"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 180.34 130.81)
+		(size 30.48 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 255 0 0.3019607843)
+		)
+		(uuid "8c329e52-9b01-4361-8c69-9ee74b8a24dc")
+		(property "Sheetname" "PowerInput"
+			(at 180.34 130.0984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PowerInput.kicad_sch"
+			(at 180.34 152.9846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ARC-RCA"
+				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/dbaec1e3-691d-49ea-a536-b8c3f5f5aa0a"
+					(page "8")
+				)
+			)
+		)
+	)
+)

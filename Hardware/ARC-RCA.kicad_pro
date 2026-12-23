@@ -665,7 +665,7 @@
         "uuid": "6145f73a-ea7c-48bf-8de1-f91a8296a010"
       }
     ],
-    "used_designators": "#PWR1-59,C1-36,D1,FB1-4,J1-4,P1,Q1,R1-20,RN1-2,T1-2,U1-9,Y1-2",
+    "used_designators": "#PWR1-59,C1-36,D1,FB1-4,J1-4,L\\-out1,P1,Q1,R1-23,R\\-out1,RN1-3,T1-2,U1-9,Y1-2",
     "variants": []
   },
   "sheets": [
@@ -674,24 +674,20 @@
       "Root"
     ],
     [
-      "7e54157c-d7c4-45e9-88f9-82e0dc151245",
-      "SPDIF"
+      "a9f8ebf6-cd84-41ac-9a90-2f9a8efed28a",
+      "DAC"
     ],
     [
-      "dbaec1e3-691d-49ea-a536-b8c3f5f5aa0a",
-      "Aduio"
+      "5207890c-ef34-4668-9045-35f9228595ef",
+      "PowerInput"
     ],
     [
       "bcca55eb-7237-4ac9-8abb-b4252cba2d6b",
       "ESP32-ce-devKitC-1"
     ],
     [
-      "309c2048-a957-48d9-8846-98f084c6746e",
-      "DAC"
-    ],
-    [
-      "8c329e52-9b01-4361-8c69-9ee74b8a24dc",
-      "PowerInput"
+      "72365def-1595-420b-bc15-c7bcd2940bc0",
+      "SPDIF"
     ]
   ],
   "text_variables": {},

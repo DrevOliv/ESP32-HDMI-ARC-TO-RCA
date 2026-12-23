@@ -727,10 +727,125 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(wire
 		(pts
-			(xy 144.78 45.72) (xy 142.24 45.72)
+			(xy 67.31 96.52) (xy 67.31 99.06)
 		)
 		(stroke
 			(width 0)
@@ -740,7 +855,17 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 38.1) (xy 144.78 45.72)
+			(xy 251.46 77.47) (xy 260.35 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b494ed7-dc5d-4a7b-bf8a-0321470c4a4f")
+	)
+	(wire
+		(pts
+			(xy 59.69 96.52) (xy 67.31 96.52)
 		)
 		(stroke
 			(width 0)
@@ -750,7 +875,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 45.72) (xy 158.75 45.72)
+			(xy 67.31 83.82) (xy 67.31 82.55)
 		)
 		(stroke
 			(width 0)
@@ -760,7 +885,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 38.1) (xy 157.48 45.72)
+			(xy 59.69 83.82) (xy 67.31 83.82)
 		)
 		(stroke
 			(width 0)
@@ -768,9 +893,19 @@
 		)
 		(uuid "c5a22b25-5f7e-4ddb-9ab2-df08561fa1f7")
 	)
+	(wire
+		(pts
+			(xy 251.46 60.96) (xy 260.35 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f29cc1fd-8e9d-499d-9c9c-cc290b771374")
+	)
 	(global_label "HDMI_CEC"
 		(shape bidirectional)
-		(at 142.24 45.72 180)
+		(at 67.31 99.06 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -780,7 +915,7 @@
 		)
 		(uuid "81294577-e1e9-46f8-8907-2a18b7d97f3b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 128.8302 45.72 0)
+			(at 67.31 112.4698 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -794,7 +929,7 @@
 	)
 	(global_label "ARC{slash}HEAC+"
 		(shape output)
-		(at 158.75 45.72 0)
+		(at 67.31 82.55 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -804,7 +939,7 @@
 		)
 		(uuid "b53506aa-b59a-4da6-88ac-7293e20098a6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 173.1048 45.72 0)
+			(at 67.31 68.1952 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -813,6 +948,132 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "Line-OUTL"
+		(shape input)
+		(at 251.46 77.47 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bd4e06b3-26d0-4fb8-86ee-9123b4ef93bb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 238.3752 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "Line-OUTR"
+		(shape input)
+		(at 251.46 60.96 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f31d96fe-2ee4-4ac4-aaa4-4c3e5fa0f440")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 238.1333 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 265.43 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2f5e0099-9bde-4de3-b988-78757a5afb5f")
+		(property "Reference" "#PWR040"
+			(at 265.43 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 265.43 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 265.43 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 265.43 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d7939236-3b98-4d14-a270-683c94a9eed1")
+		)
+		(instances
+			(project "ARC-RCA"
+				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010"
+					(reference "#PWR040")
+					(unit 1)
+				)
 			)
 		)
 	)
@@ -828,7 +1089,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3c61b242-479b-41f0-930d-8c4aaaef530d")
-		(property "Reference" "L-out"
+		(property "Reference" "L-out1"
 			(at 269.24 76.4931 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -892,7 +1153,7 @@
 		(instances
 			(project "ARC-RCA"
 				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010"
-					(reference "L-out")
+					(reference "L-out1")
 					(unit 1)
 				)
 			)
@@ -910,7 +1171,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6df067d9-4535-4922-9129-a20d00f4f4a4")
-		(property "Reference" "R-out"
+		(property "Reference" "R-out1"
 			(at 269.24 59.9831 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -974,7 +1235,85 @@
 		(instances
 			(project "ARC-RCA"
 				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010"
-					(reference "R-out")
+					(reference "R-out1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 265.43 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8ec510fc-97f2-4112-80cc-22c64c25f670")
+		(property "Reference" "#PWR039"
+			(at 265.43 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 265.43 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 265.43 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 265.43 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cd95064b-c252-42b9-93ef-7226b245fee4")
+		)
+		(instances
+			(project "ARC-RCA"
+				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010"
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -982,7 +1321,7 @@
 	)
 	(symbol
 		(lib_id "Connector:HDMI_A")
-		(at 142.24 27.94 90)
+		(at 49.53 99.06 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -993,27 +1332,29 @@
 		(fields_autoplaced yes)
 		(uuid "fe2f8d49-ee35-4161-b6b7-10765754e1cc")
 		(property "Reference" "J1"
-			(at 142.24 12.7 90)
+			(at 37.465 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "HDMI_A-CEC-ARC-Input"
-			(at 142.24 15.24 90)
+			(at 37.465 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 142.24 27.305 0)
+			(at 48.895 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1024,7 +1365,7 @@
 			)
 		)
 		(property "Datasheet" "https://en.wikipedia.org/wiki/HDMI"
-			(at 142.24 27.305 0)
+			(at 48.895 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1035,7 +1376,7 @@
 			)
 		)
 		(property "Description" "HDMI type A connector"
-			(at 142.24 27.94 0)
+			(at 49.53 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1115,8 +1456,146 @@
 		)
 	)
 	(sheet
-		(at 16.51 72.39)
-		(size 88.9 50.8)
+		(at 137.16 130.81)
+		(size 30.48 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 255 0 0.3019607843)
+		)
+		(uuid "5207890c-ef34-4668-9045-35f9228595ef")
+		(property "Sheetname" "PowerInput"
+			(at 137.16 130.0984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PowerInput.kicad_sch"
+			(at 137.16 152.9846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ARC-RCA"
+				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 88.9 85.09)
+		(size 48.26 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 0 0 0.3019607843)
+		)
+		(uuid "72365def-1595-420b-bc15-c7bcd2940bc0")
+		(property "Sheetname" "SPDIF"
+			(at 88.9 84.3784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "spdif.kicad_sch"
+			(at 88.9 121.2346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ARC-RCA"
+				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 162.56 85.09)
+		(size 53.34 34.29)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 153 0 0.3019607843)
+		)
+		(uuid "a9f8ebf6-cd84-41ac-9a90-2f9a8efed28a")
+		(property "Sheetname" "DAC"
+			(at 162.56 84.3784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "dac.kicad_sch"
+			(at 162.56 119.9646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ARC-RCA"
+				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 116.84 16.51)
+		(size 57.15 31.75)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -1131,7 +1610,7 @@
 		)
 		(uuid "bcca55eb-7237-4ac9-8abb-b4252cba2d6b")
 		(property "Sheetname" "ESP32-ce-devKitC-1"
-			(at 16.51 71.6784 0)
+			(at 116.84 15.7984 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1142,7 +1621,7 @@
 			)
 		)
 		(property "Sheetfile" "ESP32-ce-devKitC-1.kicad_sch"
-			(at 16.51 123.7746 0)
+			(at 116.84 48.8446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1156,52 +1635,6 @@
 			(project "ARC-RCA"
 				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010"
 					(page "5")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 127 68.58)
-		(size 58.42 58.42)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 255 0 255 0.3019607843)
-		)
-		(uuid "dbaec1e3-691d-49ea-a536-b8c3f5f5aa0a")
-		(property "Sheetname" "Aduio"
-			(at 127 67.8684 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Audio.kicad_sch"
-			(at 127 127.5846 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "ARC-RCA"
-				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010"
-					(page "4")
 				)
 			)
 		)

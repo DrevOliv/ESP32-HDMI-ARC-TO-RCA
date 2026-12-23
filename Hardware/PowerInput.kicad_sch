@@ -779,30 +779,6 @@
 		)
 		(uuid "df9eb0e9-f2a2-47f5-8bdc-48a2ae3e9b0c")
 	)
-	(global_label "CLEAN_3.3V"
-		(shape output)
-		(at 147.32 85.09 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3eddfaa8-c1e8-4565-9283-ab75657d1753")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 161.2514 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(symbol
 		(lib_id "power:+5V")
 		(at 100.33 83.82 0)
@@ -870,11 +846,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "7447f412-1ca4-4d34-8904-7c061c43ac00")
+			(uuid "3e9fbefc-9c6d-4664-a8cf-8a2a49f271bc")
 		)
 		(instances
 			(project "ARC-RCA"
-				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/dbaec1e3-691d-49ea-a536-b8c3f5f5aa0a/8c329e52-9b01-4361-8c69-9ee74b8a24dc"
+				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/5207890c-ef34-4668-9045-35f9228595ef"
 					(reference "#PWR07")
 					(unit 1)
 				)
@@ -948,11 +924,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "8881542c-e1f2-4676-9462-1f68a5a83cda")
+			(uuid "b7e671fc-398b-4b66-87ae-d88225207b67")
 		)
 		(instances
 			(project "ARC-RCA"
-				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/dbaec1e3-691d-49ea-a536-b8c3f5f5aa0a/8c329e52-9b01-4361-8c69-9ee74b8a24dc"
+				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/5207890c-ef34-4668-9045-35f9228595ef"
 					(reference "#PWR08")
 					(unit 1)
 				)
@@ -1026,11 +1002,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "d3f732b1-bbcd-478f-833d-d220bc51f58a")
+			(uuid "783676f1-89db-46be-a15b-6c23972b578f")
 		)
 		(instances
 			(project "ARC-RCA"
-				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/dbaec1e3-691d-49ea-a536-b8c3f5f5aa0a/8c329e52-9b01-4361-8c69-9ee74b8a24dc"
+				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/5207890c-ef34-4668-9045-35f9228595ef"
 					(reference "#PWR09")
 					(unit 1)
 				)
@@ -1103,24 +1079,102 @@
 			)
 		)
 		(pin "5"
-			(uuid "a5039402-0d27-4f62-abfe-fb49f54ad796")
+			(uuid "6734c27b-46e8-46ce-af0d-10a3e7c00e30")
 		)
 		(pin "4"
-			(uuid "543deeaf-64e9-442b-9c8a-def57c8ca8d3")
+			(uuid "5d1b288c-07c8-4e6a-80ad-4ca87c873e46")
 		)
 		(pin "3"
-			(uuid "5871f3c1-15a5-4dd9-a36d-6c34428dc2c8")
+			(uuid "f22c84a2-6a92-4810-ab36-b753057fd19d")
 		)
 		(pin "2"
-			(uuid "e9dafe03-3dda-4e92-a524-2347901283ad")
+			(uuid "4c374d6e-54bf-4474-84f7-f033b07dbe41")
 		)
 		(pin "1"
-			(uuid "fb0ebee1-8209-407a-bca5-772a165b1bc6")
+			(uuid "77395d77-cb44-409b-a0c3-1e6604ab07cf")
 		)
 		(instances
 			(project "ARC-RCA"
-				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/dbaec1e3-691d-49ea-a536-b8c3f5f5aa0a/8c329e52-9b01-4361-8c69-9ee74b8a24dc"
+				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/5207890c-ef34-4668-9045-35f9228595ef"
 					(reference "U9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 147.32 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6d0cdd23-2569-46f9-8b4d-fdb7c8fe074d")
+		(property "Reference" "#PWR020"
+			(at 147.32 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 147.32 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 147.32 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0477d4e8-9232-4482-b3ca-3b37a6d42a40")
+		)
+		(instances
+			(project "ARC-RCA"
+				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/5207890c-ef34-4668-9045-35f9228595ef"
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -1194,14 +1248,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "d7959eb6-7648-4a87-9323-d2f6e713f64c")
+			(uuid "1ee3a03a-28c4-4098-90e7-e4c7bcb38b6f")
 		)
 		(pin "1"
-			(uuid "76016664-754b-4a66-ab55-4dbacc1fcac4")
+			(uuid "9206feb0-110d-4d6f-9ae8-13ea6dd5a183")
 		)
 		(instances
 			(project "ARC-RCA"
-				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/dbaec1e3-691d-49ea-a536-b8c3f5f5aa0a/8c329e52-9b01-4361-8c69-9ee74b8a24dc"
+				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/5207890c-ef34-4668-9045-35f9228595ef"
 					(reference "C4")
 					(unit 1)
 				)
@@ -1276,14 +1330,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "db853a49-2f61-4523-b039-14fb5122b782")
+			(uuid "d6a69f5f-b56e-4936-b8c8-c688aca45345")
 		)
 		(pin "1"
-			(uuid "13ca4f68-50c6-4924-85fa-592fae239397")
+			(uuid "f8e937bf-0f42-4368-a10b-4042ea2374c1")
 		)
 		(instances
 			(project "ARC-RCA"
-				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/dbaec1e3-691d-49ea-a536-b8c3f5f5aa0a/8c329e52-9b01-4361-8c69-9ee74b8a24dc"
+				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/5207890c-ef34-4668-9045-35f9228595ef"
 					(reference "C2")
 					(unit 1)
 				)
@@ -1358,14 +1412,14 @@
 			)
 		)
 		(pin "2"
-			(uuid "77a0e967-4bd7-4d1f-aa6d-8c69536c3ab5")
+			(uuid "484e458c-f99d-4d7c-b0fc-ad2333f79cdb")
 		)
 		(pin "1"
-			(uuid "08c03014-1643-4b44-a21a-af8404f7761f")
+			(uuid "0c89a741-b708-4fc0-85c2-4ecacc1eda47")
 		)
 		(instances
 			(project "ARC-RCA"
-				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/dbaec1e3-691d-49ea-a536-b8c3f5f5aa0a/8c329e52-9b01-4361-8c69-9ee74b8a24dc"
+				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/5207890c-ef34-4668-9045-35f9228595ef"
 					(reference "C3")
 					(unit 1)
 				)
@@ -1439,11 +1493,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "f6a5a4cb-7b59-47e1-a1c2-9b07b25e5b3a")
+			(uuid "29c560da-23c6-49cb-9a86-c845819e8552")
 		)
 		(instances
 			(project "ARC-RCA"
-				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/dbaec1e3-691d-49ea-a536-b8c3f5f5aa0a/8c329e52-9b01-4361-8c69-9ee74b8a24dc"
+				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/5207890c-ef34-4668-9045-35f9228595ef"
 					(reference "#PWR010")
 					(unit 1)
 				)

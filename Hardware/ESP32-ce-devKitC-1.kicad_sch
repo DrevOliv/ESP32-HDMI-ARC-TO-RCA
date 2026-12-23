@@ -2089,6 +2089,17 @@
 		)
 		(uuid "58bf0cb4-d0d3-48d1-96fb-ebb576909e47")
 	)
+	(text "To select the output as the main output edit register 6Bh, page 98\n\nbit:     7   6 5 4   3   2 1 0\n         -  MOSSRC   -  MOPSRC\nTV:      0   0 0 1   0   0 0 1   = 0x11\nESP32:   0   1 0 0   0   1 0 0   = 0x44"
+		(exclude_from_sim no)
+		(at 192.786 56.896 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dd30067e-03fa-4e9c-b4e0-93b128ef1299")
+	)
 	(junction
 		(at 59.69 55.88)
 		(diameter 0)
@@ -2114,10 +2125,6 @@
 		(uuid "bf0c0f40-edd6-4801-a3a7-42d89d86d313")
 	)
 	(no_connect
-		(at 144.78 60.96)
-		(uuid "08aaada6-642a-45c1-a970-f8cb17cddc1a")
-	)
-	(no_connect
 		(at 144.78 63.5)
 		(uuid "0c377685-ff7f-4b70-96e5-293ee6ba04c3")
 	)
@@ -2126,16 +2133,12 @@
 		(uuid "0c63015d-6b59-448a-b49d-c610f9d29194")
 	)
 	(no_connect
+		(at 99.06 38.1)
+		(uuid "2b2b836b-1f40-476e-a170-4f827435403f")
+	)
+	(no_connect
 		(at 144.78 40.64)
 		(uuid "2c41c270-a790-4cb4-8ebd-c95b8252a069")
-	)
-	(no_connect
-		(at 144.78 58.42)
-		(uuid "2d96f281-5448-49f5-bf9b-79d5a494d7fe")
-	)
-	(no_connect
-		(at 144.78 53.34)
-		(uuid "390f7566-49d8-4cbb-8803-8033eef8d6ad")
 	)
 	(no_connect
 		(at 144.78 68.58)
@@ -2168,10 +2171,6 @@
 	(no_connect
 		(at 99.06 50.8)
 		(uuid "c942a47d-a2f6-44ab-ad0d-e087c32a252b")
-	)
-	(no_connect
-		(at 144.78 50.8)
-		(uuid "ce03ae28-b600-492b-9485-970ac973a29e")
 	)
 	(no_connect
 		(at 139.7 76.2)
@@ -2235,13 +2234,23 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 60.96) (xy 144.78 60.96)
+			(xy 158.75 55.88) (xy 160.02 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "15e8c1a0-1041-4fc7-bac7-8dde88f9818f")
+		(uuid "12358fee-79d5-4e4f-84c4-cf75fff7d384")
+	)
+	(wire
+		(pts
+			(xy 139.7 58.42) (xy 151.13 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1417ffe9-c9b7-421c-9da6-53d63b45d665")
 	)
 	(wire
 		(pts
@@ -2295,16 +2304,6 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 55.88) (xy 144.78 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3dc4605c-9389-4f9a-b53f-c3c5c0c82a59")
-	)
-	(wire
-		(pts
 			(xy 57.15 49.53) (xy 59.69 49.53)
 		)
 		(stroke
@@ -2325,6 +2324,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 60.96) (xy 151.13 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56a7e81e-37e0-4f73-ae35-4366f8af2cd0")
+	)
+	(wire
+		(pts
 			(xy 104.14 43.18) (xy 99.06 43.18)
 		)
 		(stroke
@@ -2342,6 +2351,16 @@
 			(type default)
 		)
 		(uuid "64b487e9-77a4-40ac-b9ea-0f62807edc63")
+	)
+	(wire
+		(pts
+			(xy 158.75 53.34) (xy 160.02 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b27ba3f-5b01-463d-9991-41d3c820c86d")
 	)
 	(wire
 		(pts
@@ -2425,6 +2444,16 @@
 	)
 	(wire
 		(pts
+			(xy 158.75 60.96) (xy 160.02 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bbd583c-27c0-4bc5-9afa-f3bcf4dfbeba")
+	)
+	(wire
+		(pts
 			(xy 139.7 45.72) (xy 144.78 45.72)
 		)
 		(stroke
@@ -2432,6 +2461,16 @@
 			(type default)
 		)
 		(uuid "9f324e55-9289-44e4-b899-b35628d2bfa8")
+	)
+	(wire
+		(pts
+			(xy 158.75 58.42) (xy 160.02 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f7fffa0-f124-4446-97cd-31031d1a730b")
 	)
 	(wire
 		(pts
@@ -2485,16 +2524,6 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 58.42) (xy 144.78 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c47b633d-06e5-4b72-9fd5-25f718e398b2")
-	)
-	(wire
-		(pts
 			(xy 104.14 55.88) (xy 59.69 55.88)
 		)
 		(stroke
@@ -2502,6 +2531,16 @@
 			(type default)
 		)
 		(uuid "c4da7c21-7496-4291-be75-a5e46765db72")
+	)
+	(wire
+		(pts
+			(xy 139.7 53.34) (xy 151.13 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c54c97cb-c5c9-436b-94c9-5a4efcd2de44")
 	)
 	(wire
 		(pts
@@ -2515,13 +2554,13 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 53.34) (xy 144.78 53.34)
+			(xy 139.7 55.88) (xy 151.13 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e2d41432-eff8-4726-a0b7-b34d580e9855")
+		(uuid "e058e783-d1a6-46a4-9299-7d61d4250875")
 	)
 	(wire
 		(pts
@@ -2575,7 +2614,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 50.8) (xy 144.78 50.8)
+			(xy 139.7 50.8) (xy 160.02 50.8)
 		)
 		(stroke
 			(width 0)
@@ -9054,7 +9093,7 @@
 	)
 	(global_label "U5_XSMT_GPIO"
 		(shape output)
-		(at 144.78 55.88 0)
+		(at 160.02 50.8 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9064,7 +9103,7 @@
 		)
 		(uuid "646dbf42-2db3-43e2-890a-06952cb4a420")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 161.5537 55.88 0)
+			(at 176.7937 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9097,6 +9136,54 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "I2S-MCLK_U1A-GPIO"
+		(shape output)
+		(at 160.02 53.34 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "677e7bab-6d1c-46f5-9364-0880376b1eaf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 183.2648 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "I2S-DOUT_U1A-GPIO"
+		(shape output)
+		(at 160.02 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6793257a-f972-4c8c-aefe-3e3e6265d6ed")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 183.1439 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -9172,6 +9259,54 @@
 			)
 		)
 	)
+	(global_label "I2S-LRCK_U1A-GPIO"
+		(shape output)
+		(at 160.02 58.42 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7e05f95a-6065-4950-90f0-eb161939d510")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 183.0834 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "I2S-BCLK_U1A-GPIO"
+		(shape output)
+		(at 160.02 55.88 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "86c6b4dc-cc4e-4b9b-93e4-fab210856068")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 183.0834 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "U1A_PCM_RST-GPIO"
 		(shape output)
 		(at 99.06 63.5 180)
@@ -9219,7 +9354,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+3V3"
 			(at 87.63 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9269,6 +9404,85 @@
 			(project "ARC-RCA"
 				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/bcca55eb-7237-4ac9-8abb-b4252cba2d6b"
 					(reference "#PWR057")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 154.94 60.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "188fb1ef-8497-4439-a176-83fab79fd857")
+		(property "Reference" "R13"
+			(at 149.352 60.96 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33"
+			(at 154.94 60.96 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 154.94 62.738 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 154.94 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d796e479-2fa9-481c-b822-5ce4f1bb3943")
+		)
+		(pin "1"
+			(uuid "666abd03-bae0-4f33-8cf5-7d00fed338c8")
+		)
+		(instances
+			(project "ARC-RCA"
+				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/bcca55eb-7237-4ac9-8abb-b4252cba2d6b"
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -9918,8 +10132,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3.3V")
-		(at 99.06 38.1 0)
+		(lib_id "Device:R")
+		(at 154.94 55.88 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9927,11 +10141,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "952d6184-84d0-46e9-92d2-0e4ee8f8858e")
-		(property "Reference" "#PWR017"
-			(at 99.06 41.91 0)
-			(hide yes)
+		(uuid "803cbaf1-f99c-4bec-b99f-46786abc595e")
+		(property "Reference" "R11"
+			(at 149.352 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9940,8 +10152,8 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
-			(at 99.06 33.02 0)
+		(property "Value" "33"
+			(at 154.94 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9951,7 +10163,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 99.06 38.1 0)
+			(at 154.94 54.102 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9962,7 +10174,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 99.06 38.1 0)
+			(at 154.94 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9972,8 +10184,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 99.06 38.1 0)
+		(property "Description" "Resistor"
+			(at 154.94 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9984,12 +10196,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "9070913e-8d34-4624-ad01-da148377882a")
+			(uuid "e6cedfe6-9860-4db6-a6bf-dcfe8a1a75fb")
+		)
+		(pin "2"
+			(uuid "ddba61b5-8e0e-4fb7-ad50-feec7f37e28b")
 		)
 		(instances
 			(project "ARC-RCA"
 				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/bcca55eb-7237-4ac9-8abb-b4252cba2d6b"
-					(reference "#PWR017")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -10018,7 +10233,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+3V3"
 			(at 68.58 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10068,6 +10283,85 @@
 			(project "ARC-RCA"
 				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/bcca55eb-7237-4ac9-8abb-b4252cba2d6b"
 					(reference "#PWR056")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 154.94 53.34 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a6cc80eb-bbb8-423b-ac88-17a835cf7e5a")
+		(property "Reference" "R10"
+			(at 149.352 53.34 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33"
+			(at 154.94 53.34 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 154.94 55.118 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 154.94 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4587d42a-d774-47ea-8f9b-de72912245fe")
+		)
+		(pin "2"
+			(uuid "ea649100-a526-4b2e-8c41-f1ddac4447ae")
+		)
+		(instances
+			(project "ARC-RCA"
+				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/bcca55eb-7237-4ac9-8abb-b4252cba2d6b"
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -10224,6 +10518,85 @@
 			(project "ARC-RCA"
 				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/bcca55eb-7237-4ac9-8abb-b4252cba2d6b"
 					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 154.94 58.42 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ef8e93f0-0ec8-400f-874f-d66000eec51a")
+		(property "Reference" "R12"
+			(at 149.352 58.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33"
+			(at 154.94 58.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 154.94 56.642 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 154.94 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 154.94 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "219e7f60-dbc8-480a-97a7-ce44c54d1e43")
+		)
+		(pin "1"
+			(uuid "b07a05f9-dafd-4f65-8c90-5edabd3b3178")
+		)
+		(instances
+			(project "ARC-RCA"
+				(path "/6145f73a-ea7c-48bf-8de1-f91a8296a010/bcca55eb-7237-4ac9-8abb-b4252cba2d6b"
+					(reference "R12")
 					(unit 1)
 				)
 			)
